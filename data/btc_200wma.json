@@ -1,18 +1,18 @@
 {
   "metadata": {
-    "generated": "2026-11-23 20:55 UTC",
+    "generated": "2026-11-30 22:03 UTC",
     "source": "BTC_USD.csv",
     "wma_period": 200,
     "touch_threshold_pct": 5.0,
     "simulation_amount": 10000,
-    "total_weeks": 637,
+    "total_weeks": 638,
     "first_wma_date": "2018-07-15"
   },
   "current": {
-    "price": 61050.52,
-    "wma200": 68352.26,
-    "pct_above_wma": -10.7,
-    "date": "2026-11-29"
+    "price": 58931.37,
+    "wma200": 68526.68,
+    "pct_above_wma": -14.0,
+    "date": "2026-12-06"
   },
   "chart_data": {
     "2014-09-21": {
@@ -2560,8 +2560,12 @@
       "wma200": 68165.88
     },
     "2026-11-29": {
-      "close": 61050.52,
-      "wma200": 68352.26
+      "close": 59959.48,
+      "wma200": 68346.8
+    },
+    "2026-12-06": {
+      "close": 58931.37,
+      "wma200": 68526.68
     }
   },
   "touches": [
@@ -2654,13 +2658,13 @@
       "returns": {
         "1mo": 0.5,
         "3mo": 27.1,
-        "6mo": -3.5,
+        "6mo": -6.8,
         "12mo": null
       },
       "sim_values": {
         "1mo": 10049,
         "3mo": 12706,
-        "6mo": 9654,
+        "6mo": 9319,
         "12mo": null
       },
       "is_current": false
@@ -2671,19 +2675,19 @@
       "price": 65305.06,
       "wma200": 67973.67,
       "pct_from_wma": -3.9,
-      "min_date": "2026-11-29",
-      "min_price": 61050.52,
-      "min_pct": -10.7,
-      "duration_weeks": 3,
-      "below_weeks": 3,
+      "min_date": "2026-12-06",
+      "min_price": 58931.37,
+      "min_pct": -14.0,
+      "duration_weeks": 4,
+      "below_weeks": 4,
       "returns": {
-        "1mo": -6.5,
+        "1mo": -9.8,
         "3mo": null,
         "6mo": null,
         "12mo": null
       },
       "sim_values": {
-        "1mo": 9349,
+        "1mo": 9024,
         "3mo": null,
         "6mo": null,
         "12mo": null
@@ -2696,7 +2700,7 @@
     "completed_touches": 4,
     "hit_rate_12mo": 100,
     "avg_return_12mo": 382.6,
-    "avg_return_6mo": 61.5,
+    "avg_return_6mo": 60.7,
     "avg_return_3mo": 29.9,
     "avg_return_1mo": 10.0,
     "hit_rate_1mo": 100,
