@@ -1,18 +1,18 @@
 {
   "metadata": {
-    "generated": "2026-12-07 22:33 UTC",
+    "generated": "2026-12-15 06:14 UTC",
     "source": "BTC_USD.csv",
     "wma_period": 200,
     "touch_threshold_pct": 5.0,
     "simulation_amount": 10000,
-    "total_weeks": 639,
+    "total_weeks": 640,
     "first_wma_date": "2018-07-15"
   },
   "current": {
-    "price": 47821.32,
-    "wma200": 68594.24,
-    "pct_above_wma": -30.3,
-    "date": "2026-12-13"
+    "price": 44331.25,
+    "wma200": 68693.08,
+    "pct_above_wma": -35.5,
+    "date": "2026-12-20"
   },
   "chart_data": {
     "2014-09-21": {
@@ -2568,8 +2568,12 @@
       "wma200": 68464.07
     },
     "2026-12-13": {
-      "close": 47821.32,
-      "wma200": 68594.24
+      "close": 47585.77,
+      "wma200": 68593.06
+    },
+    "2026-12-20": {
+      "close": 44331.25,
+      "wma200": 68693.08
     }
   },
   "touches": [
@@ -2679,19 +2683,19 @@
       "price": 65305.06,
       "wma200": 67973.67,
       "pct_from_wma": -3.9,
-      "min_date": "2026-12-06",
-      "min_price": 46408.95,
-      "min_pct": -32.2,
-      "duration_weeks": 5,
-      "below_weeks": 5,
+      "min_date": "2026-12-20",
+      "min_price": 44331.25,
+      "min_pct": -35.5,
+      "duration_weeks": 6,
+      "below_weeks": 6,
       "returns": {
-        "1mo": -26.8,
+        "1mo": -27.1,
         "3mo": null,
         "6mo": null,
         "12mo": null
       },
       "sim_values": {
-        "1mo": 7323,
+        "1mo": 7287,
         "3mo": null,
         "6mo": null,
         "12mo": null
